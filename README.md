@@ -1,11 +1,11 @@
 ## NR-data-reader
 
-A Python toolkit for reading, processing, and analysing data from numerical relativity simulations. This project uses `numpy`, `pandas` and `SciPy` to transform raw, multi-level simulation output into clean, analysis-ready datasets and generates plots of several physical quantities.
+A Python toolkit for reading, processing, and analysing data from numerical relativity simulations. This project uses `numpy`, `pandas` and `SciPy` to transform raw, multi-level simulation output into analysis-ready datasets and generates plots of several physical quantities.
 
 ## Features
 
 -   Automatically scans a directory to discover all available physical variables.
--   All complex file parsing and data processing logic is encapsulated within th `NRDataReader` class which implements pandas data frames to reshape the irregular data.
+-   All complex file parsing and data processing logic is encapsulated within the `NRDataReader` class which implements pandas data frames to reshape the irregular data.
 -   Combines data from multiple Adaptive Mesh Refinement levels, ensuring that data from the finest available grid is always used.
 -   **Numerical Methods:**
     -   Deals with singularities by regularising divergent quantities before performing some operations.
