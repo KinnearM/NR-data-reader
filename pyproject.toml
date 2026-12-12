@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nr-data-reader"
+version = "0.1.0"
+description = "Read and combine 1D output from BAM numerical-relativity simulations."
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas"]
